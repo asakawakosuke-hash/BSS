@@ -1,0 +1,205 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: New Material
+  m_Shader: {fileID: 4800000, guid: e21de0d2f5c33234ea9b688126c8d1e6, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _BGMODE_AUTO
+  - _USEEDGEONLY_ON
+  - _USEPIXELATE_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AlphaTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: b34907d7efb3bbb47880dd0eb23cbb4c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _BarDensity: 0.25
+    - _BarSpeed: 12
+    - _BarThickness: 0.008
+    - _BgMode: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BlockSize: 0.2
+    - _BlockSpeed: 20
+    - _BlockStrength: 0.1
+    - _BumpScale: 1
+    - _ChromaAmount: 0.025
+    - _ChromaSpeed: 5
+    - _ChromaticAberration: 0
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DissolveIntensity: 0.202
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EmissionIntensity: 0
+    - _EnableExternalAlpha: 0
+    - _EnvironmentReflections: 1
+    - _FlickerIntensity: 0.257
+    - _FlickerOn: 0.193
+    - _FlickerSpeed: 6.6
+    - _GhostSpeed: 2
+    - _GhostStrength: 0.4
+    - _GlitchBlockSize: 0.5
+    - _GlitchFrequency: 1
+    - _GlitchIntensity: 1
+    - _GlitchOutlineOnly: 0
+    - _GlitchSpeed: 10
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Metallic: 0
+    - _NoiseIntensity: 0.08
+    - _OcclusionStrength: 1
+    - _OutlineAlpha: 1
+    - _OutlineEmission: 4
+    - _OutlineFlickerSpeed: 8
+    - _OutlineGlitchIntensity: 0.7
+    - _OutlineGlitchOffset: 0.05
+    - _OutlineGlitchSpeed: 5
+    - _OutlineWidth: 0.05
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _RGBSplit: 0.05
+    - _ReceiveShadows: 1
+    - _ScanFreq: 120
+    - _ScanIntensity: 0.12
+    - _ScanLineCount: 84
+    - _ScanLineIntensity: 0
+    - _ScanLineOn: 0.248
+    - _ScanLineSpeed: 2.75
+    - _ScanLineWidth: 0
+    - _ScanlineDensity: 80
+    - _ScanlineFreq: 200
+    - _ScanlineIntensity: 0.15
+    - _ScanlineSpeed: 1
+    - _SliceCount: 20
+    - _SliceProb: 0.15
+    - _SliceShift: 0.15
+    - _SliceSpeed: 8
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _UseEdgeOnly: 1
+    - _UseHShift: 1
+    - _UsePixelate: 1
+    - _UseVJump: 1
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ChromaColor1: {r: 0, g: 0.8, b: 1, a: 1}
+    - _ChromaColor2: {r: 1, g: 0, b: 0.8, a: 1}
+    - _Color: {r: 0.0039215684, g: 0.7726687, b: 1, a: 1}
+    - _ColorShiftB: {r: 0.19999996, g: 0.19999996, b: 1, a: 1}
+    - _ColorShiftG: {r: 0.19999996, g: 1, b: 0.19999996, a: 1}
+    - _ColorShiftR: {r: 1, g: 0.19999996, b: 0.19999996, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _Flip: {r: 1, g: 1, b: 1, a: 1}
+    - _GlowColor: {r: 0.5, g: 0, b: 1, a: 1}
+    - _OutlineColor: {r: 0, g: 1, b: 1, a: 1}
+    - _OutlineNeonA: {r: 0, g: 1, b: 0.8, a: 1}
+    - _OutlineNeonB: {r: 1, g: 0, b: 1, a: 1}
+    - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &6131529909155985276
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
